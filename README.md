@@ -4,7 +4,7 @@
 
 An eye made of text characters. It follows your mouse and blinks when you click.
 
-![The eye looking around, blinking and glitching](demo.gif)
+![The eye following the mouse while its colours, characters and pupil are changed in the options menu](demo.gif)
 
 Everything is drawn by code, with no image files behind it.
 
